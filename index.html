@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Picture</title>
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        img {
+            max-width: 90vw; /* Makes it very big while staying within screen */
+            max-height: 95vh; /* Prevents it from becoming taller than the screen */
+            width: auto; /* Maintains aspect ratio */
+            border-radius: 16px;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.95);
+            transition: transform 0.4s ease;
+        }
+
+            img:hover {
+                transform: scale(1.25);
+            }
+    </style>
+</head>
+<body>
+
+    <div>
+        <img src="https://cdn.discordapp.com/attachments/1314157204814696470/1509964596268503191/edited_2.png?ex=6a1b179d&is=6a19c61d&hm=9e1670745de1a31aaf6f03274718e650e889221a97c62a8b971a8ca12b94350d&"
+             alt="My Picture">
+    </div>
+
+</body>
+</html>
